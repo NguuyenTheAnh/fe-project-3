@@ -89,3 +89,4 @@ Dự án sẽ được chạy tại `http://localhost:5173` (hoặc một cổng
 - **Làm bài kiểm tra**: Tham gia các bài kiểm tra và xem lại kết quả.
 - **Quản lý tài khoản**: Cập nhật thông tin cá nhân và xem các khóa học đã đăng ký.
 - **Đánh giá khóa học**: Viết và gửi đánh giá cho các khóa học đã hoàn thành.
+# fe-project-2
